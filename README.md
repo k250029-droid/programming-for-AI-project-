@@ -5,8 +5,6 @@ Sage listens to a spoken English command, works out what you want with a small m
 Programming for AI project, BAI-3B, National University of Computer and Emerging Sciences, Karachi Campus.
 Group members: 25K-0029 Abdul Farid, 25K-0096 Taimoor Ali.
 
-![The assistant page](assets/screenshots/01-assistant.png)
-
 ## Contents
 
 1. [What it can do](#what-it-can-do)
@@ -17,12 +15,11 @@ Group members: 25K-0029 Abdul Farid, 25K-0096 Taimoor Ali.
 6. [The machine learning part](#the-machine-learning-part)
 7. [Evaluation results](#evaluation-results)
 8. [Testing](#testing)
-9. [Screenshots](#screenshots)
-10. [Settings, data and privacy](#settings-data-and-privacy)
-11. [Troubleshooting](#troubleshooting)
-12. [Limitations](#limitations)
-13. [Future improvements](#future-improvements)
-14. [References](#references)
+9. [Settings, data and privacy](#settings-data-and-privacy)
+10.[Troubleshooting](#troubleshooting)
+11.[Limitations](#limitations)
+12.[Future improvements](#future-improvements)
+13.[References](#references)
 
 ## What it can do
 
@@ -45,7 +42,7 @@ Microphone
 Vosk speech recognition  ->  text such as "what time is it"
    |
    v
-Text cleaning            ->  lower case, symbols to words, numbers to a "num" placeholder
+Text cleaning            ->  lowercase, symbols to words, numbers to a "num" placeholder
    |
    v
 TF-IDF features          ->  one row of 8,538 numbers per command
