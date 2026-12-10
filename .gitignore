@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+
+models/*
+!models/README.txt
+
+data/notes.json
+data/reminders.json
+data/settings.json
+data/speech_test/
+*.broken
+*.tmp
