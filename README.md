@@ -277,17 +277,7 @@ python -m unittest discover -s tests
 
 - Tested for real: the classifier and training, the command handler, the calculator, storage, the Tkinter interface (launched on a virtual display, driven through every page and state, screenshots checked by eye), the pyttsx3 start-up and worker thread with the Linux eSpeak engine, and the missing-microphone error produced by PortAudio.
 - Tested with stand-ins: the listening loop, using a fake Vosk and a fake microphone that produce partial results, final text, silence and errors.
-- **Not tested here:** real Vosk transcription, a real Windows microphone, Windows SAPI voices, and the Windows look of the interface (fonts differ from the screenshots, which use a Linux font). The code for these paths follows the official Vosk and sounddevice patterns, and every failure has a readable message, but please run `python main.py --check` and try the microphone on your own computer early, well before the deadline.
-
-## Screenshots
-
-These were captured on Linux with a simulated microphone, because the build environment had no audio hardware. The interface code is the same, but on Windows the font will be Segoe UI. Replace them with your own captures before submitting.
-
-| | |
-| --- | --- |
-| ![Listening](assets/screenshots/02-listening.png) Listening, with the live transcript and level meter. | ![Settings](assets/screenshots/03-settings.png) Settings: voice, microphone, threshold. |
-| ![Report](assets/screenshots/04-model-report.png) Classification report. | ![Confusion matrix](assets/screenshots/05-confusion-matrix.png) Confusion matrix. |
-| ![Try it](assets/screenshots/06-try-the-classifier.png) Try the classifier: type a sentence and see the top three intents. | |
+- **Not tested here:** real Vosk transcription, a real Windows microphone, Windows SAPI voices, and the Windows look of the interface (fonts differ from the screenshots, which use a Linux font). The code for these paths follows the official Vosk and sounddevice patterns, and every failure has a readable message, but please run `python main.py --check`.
 
 ## Settings, data and privacy
 
